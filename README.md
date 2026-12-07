@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I'm Nirmit</h1>
+# 👋 Hi, I'm Nirmit
 
 <h3 align="center">
-Full Stack Developer • ML Enthusiast • Building Cool Stuff
+Applied AI Engineer • Machine Learning • Computer Vision • Edge AI
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=00F7FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Machine+Learning+Engineer;Building+Scalable+Applications;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=00F7FF&center=true&vCenter=true&width=850&lines=Applied+AI+Engineer;Machine+Learning+Enthusiast;Computer+Vision+%26+Edge+AI;Building+Intelligent+Systems;Turning+Ideas+Into+Intelligent+Solutions" />
 </p>
 
 <p align="center">
@@ -21,39 +21,48 @@ Full Stack Developer • ML Enthusiast • Building Cool Stuff
 #include <vector>
 using namespace std;
 
-class Developer {
+class Engineer {
 
 public:
 
     string name = "Nirmit";
-    string role = "Full Stack Developer";
+    string role = "Aspiring Applied AI Engineer";
+    string specialization = "Computer Vision & Edge AI";
     string location = "Delhi, India";
 
     vector<string> languages = {
-        "C++",
         "Python",
-        "JavaScript",
-        "TypeScript"
+        "C++",
+        "SQL"
     };
 
-    vector<string> techStack = {
-        "React",
-        "Next.js",
-        "Node.js",
-        "Express",
-        "MongoDB"
+    vector<string> interests = {
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Deep Learning",
+        "Computer Vision",
+        "Edge AI",
+        "Intelligent Systems",
+        "AI Model Optimization"
+    };
+
+    vector<string> currentlyExploring = {
+        "Deep Learning",
+        "Computer Vision",
+        "Model Deployment",
+        "Edge AI",
+        "AI Research"
     };
 
     vector<string> hobbies = {
         "Calisthenics",
         "Football",
-        "Electric Guitar",
-        "Designing Crazy Apps"
+        "Electric Guitar"
     };
 
-    bool currentlyLearning = true;
+    bool alwaysLearning = true;
 
-    string motto = "Code. Learn. Improve. Repeat.";
+    string motto = "Build. Experiment. Innovate. Repeat.";
 };
 ```
 
@@ -61,9 +70,11 @@ public:
 
 # ⚔ Tech Stack
 
+<!-- Your existing tech stack goes here -->
+
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,react,nextjs,nodejs,express,mongodb,mysql,firebase,git,github,docker,linux,vscode,postman&perline=9"/>
+<!-- Keep your existing skillicons.dev stack image here -->
 
 </p>
 
@@ -74,6 +85,7 @@ public:
 <p align="center">
   <img src="https://ghchart.rshah.org/nirmittgoyall" />
 </p>
+
 ---
 
 # 📈 Contribution Graph
@@ -117,15 +129,17 @@ public:
 # 🚀 Current Focus
 
 ```txt
-🚀 Building     → Full Stack Applications
+🧠 Learning       → Machine Learning & Deep Learning
 
-🧠 Learning    → Machine Learning & AI
+👁️ Exploring      → Computer Vision
 
-📱 Exploring   → React Native
+⚡ Building       → AI/ML Projects & Intelligent Systems
 
-⚙️ Improving   → System Design & Backend
+🔬 Experimenting  → Model Training & Optimization
 
-💡 Goal        → Build Products That People Love
+🤖 Exploring      → Edge AI & AI Deployment
+
+🎯 Goal           → Become an Applied AI Engineer
 ```
 
 ---
@@ -134,10 +148,11 @@ public:
 
 | Project | Description |
 |----------|-------------|
-| 📱 Full Stack Apps | MERN & Next.js applications |
-| 🤖 ML Projects | Computer Vision & Machine Learning |
-| 🌐 Portfolio | Personal website & UI experiments |
-| ⚡ Utilities | Productivity & Automation tools |
+| 👁️ Computer Vision | Image processing, object detection and visual recognition |
+| 🤖 Machine Learning | Predictive models and intelligent applications |
+| 🧠 Deep Learning | Neural networks and deep learning experiments |
+| ⚡ Edge AI | Exploring optimized AI models and edge deployment |
+| 🔬 AI Research | Exploring research papers, experimentation and implementation |
 
 ---
 
